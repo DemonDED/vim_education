@@ -1,0 +1,13 @@
+ex commands:
+
+:q - exit
+:w - save
+:wq - save and exit (ZZ analog)
+:e! - exit without save file and open this file
+:q! - exit without save file
+
+command mode commands:
+
+ZZ - save and exit
+i - enter edit mode
+
